@@ -1,65 +1,92 @@
-Oyun Tanıtım Portalı
+# Oyun Tanıtım Portalı
 
-Video Linki: https://drive.google.com/file/d/1HfenD-UO3b42gtnoXb2LIkhmQoaIq0Lw/view?usp=drive_link
+**BLM2537 Açık Kaynaklı Web Programlama: Dönem Projesi (2026–2027 Güz)**
 
-Sevdiğim oyunları (Elden Ring, Cyberpunk 2077 ve The Witcher 3) tanıtmak, oyunların özelliklerini, ekran görüntülerini, karakter sınıflarını ve sistem gereksinimlerini incelemek için yapılan bir oyun tanıtım web sitesi.
+Sevdiğim üç oyunu (**Elden Ring**, **Cyberpunk 2077** ve **The Witcher 3**) tanıtan bir web sitesi. Ziyaretçiler oyunların konusunu, özelliklerini, oyun içi ekran görüntülerini ve karakter sınıflarını inceleyebilir, sistem gereksinimlerini karşılaştırabilir ve oyunlara puan verip yorum yazabilir.
 
-Kullanılan şeyler:
+🎬 **Video:** [1. hafta tanıtım videosu](https://drive.google.com/file/d/1HfenD-UO3b42gtnoXb2LIkhmQoaIq0Lw/view?usp=drive_link)
 
-HTML
+---
 
-CSS
+## Kullanılan Teknolojiler
 
-JavaScript (sonra eklenecek)
+| Başlık | Seçim |
+|---|---|
+| Temel teknolojiler | HTML, CSS, JavaScript |
+| Veri saklama | localStorage (tarayıcıda) |
+| JavaScript ile yönetilecek veri | Oyuncu yorumları ve puanları (ekleme, listeleme, güncelleme, silme) |
+| Harici API | Yok |
+| Sunucu tarafı | Yok |
+| CSS çerçevesi / kütüphane | Yok (harici `stil.css`, Flexbox ve Grid) |
 
-Flask (sonra eklenecek)
+---
 
-PostgreSQL (sonra eklenecek)
+## Sayfalar
 
-Şu anki durum:
+| Sayfa | İçerik |
+|---|---|
+| `index.html` | Ana sayfa ve Elden Ring tanıtımı: özellikler, galeri, karakterler |
+| `cyberpunk.html` | Cyberpunk 2077 tanıtımı: özellikler, galeri, karakterler |
+| `witcher.html` | The Witcher 3 tanıtımı: özellikler, galeri, karakterler |
+| `gereksinimler.html` | Üç oyunun minimum ve önerilen sistem gereksinimlerini karşılaştıran tablolar |
+| `incelemeler.html` | Oyunlara puan (0–100) ve yorum ekleme formu, kaydedilen yorumların tablosu |
 
-Proje şu an taslak aşamasında. Sadece HTML ve CSS ile yapılmış 3 oyun sayfası var:
+Tüm sayfalar üst menü ile birbirine bağlıdır. Her oyun sayfası kendi renk temasını kullanır: Elden Ring altın, Cyberpunk neon sarı, Witcher kırmızı.
 
-1. drive linki: (Buraya kendi Google Drive klasör linkini yapıştırabilirsin)
+---
 
-2. Oyun - Elden Ring (index.html)
+## Şu Anki Durum
 
-3. Oyun - Cyberpunk 2077 (cyberpunk.html)
+✅ Tamamlanan haftalar: **1–5**. Site HTML ve CSS olarak hazır, telefon ve tablete uyumlu. JavaScript kısmı sonraki haftalarda eklenecek.
 
-4. Oyun - The Witcher 3 (witcher.html)
+| Hafta | Yapılacak iş | Durum |
+|---|---|---|
+| 1 | Konu, GitHub deposu, klasörler ve `index.html` | ✅ |
+| 2 | `cyberpunk.html`, `witcher.html`, resimler ve üst menü | ✅ |
+| 3 | `gereksinimler.html` tablosu ve `incelemeler.html` formu | ✅ |
+| 4 | `stil.css`: renkler, yazı tipleri, kapak alanı, Flexbox menü | ✅ |
+| 5 | Grid/Flexbox kartlar, tablo ve form stilleri, `@media` mobil uyum | ✅ |
+| 6 | `uygulama.js`: DOM ile tıklama ve resim değiştirme | ⏳ |
+| 7 | Yorum formu doğrulaması (boş alan, puan 0–100) ve uyarı mesajı | ⏳ |
+| 8 | Yorumları localStorage'a kaydetme ve tabloda listeleme | ⏳ |
+| 9 | Yorum düzenleme ve silme, son kontroller | ⏳ |
 
-Nasıl çalıştırılır?
+---
 
-Depoyu bilgisayarına indir:
+## Nasıl Çalıştırılır?
 
-1. git clone https://github.com/KULLANICI_ADIN/OyunTanitim.git
-
-
+1. Depoyu bilgisayarına indir:
+   ```bash
+   git clone https://github.com/Lichtt1/OyunTanitim.git
+   ```
 2. Klasörün içine gir.
+3. `index.html` dosyasını tarayıcıda aç (veya VS Code'da **Live Server** eklentisiyle **Go Live** düğmesine bas).
 
-3. index.html dosyasını tarayıcıda aç (veya VS Code içinde Live Server ile Go Live düğmesine bas).
+Başka bir şey kurmaya gerek yok.
 
-4. Şimdilik başka bir şey kurmaya gerek yok.
+---
 
-Klasör yapısı
+## Klasör Yapısı
 
+```
 OyunTanitim/
 ├── css/
 │   └── stil.css
 ├── img/
 │   ├── logo.svg
-│   ├── elden-kapak.jpg
-│   ├── elden-galeri-1.jpg
-│   ├── elden-galeri-2.jpg
-│   ├── elden-galeri-3.jpg
-│   ├── elden-savasci.jpg
-│   ├── elden-buyucu.jpg
-│   ├── elden-samuray.jpg
-│   ├── elden-rahip.jpg
-│   ├── elden-hancerci.jpg
+│   ├── elden-kapak.png
+│   ├── elden-galeri-1.jpg … elden-galeri-3.jpg
+│   ├── elden-ring-class-*.jpg        (5 karakter resmi)
 │   ├── cyberpunk-kapak.jpg
-│   └── witcher-kapak.jpg
+│   ├── cyberpunk-galeri-1.jpg … cyberpunk-galeri-3.jpg
+│   ├── cyberpunk-*.jpg               (5 karakter resmi)
+│   ├── witcher-kapak.jpg
+│   ├── witcher-galeri-1.jpg … witcher-galeri-3.jpg
+│   └── witcher-*.jpg                 (5 karakter resmi)
 ├── index.html
 ├── cyberpunk.html
 ├── witcher.html
+├── gereksinimler.html
+├── incelemeler.html
 └── README.md
+```
