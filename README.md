@@ -57,7 +57,7 @@ Tüm sayfalar üst menü ile birbirine bağlıdır. Her oyun sayfası kendi renk
 
 1. Depoyu bilgisayarına indir:
    ```bash
-   git clone https://github.com/Lichtt1/OyunTanitim.git
+   git clone https://github.com/Lichtt1/Oyun-Tan-t-m-Sitesi.git
    ```
 2. Klasörün içine gir.
 3. `index.html` dosyasını tarayıcıda aç (veya VS Code'da **Live Server** eklentisiyle **Go Live** düğmesine bas).
@@ -69,7 +69,7 @@ Başka bir şey kurmaya gerek yok.
 ## Klasör Yapısı
 
 ```
-OyunTanitim/
+Oyun-Tan-t-m-Sitesi/
 ├── css/
 │   └── stil.css
 ├── img/
