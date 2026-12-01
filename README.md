@@ -4,7 +4,10 @@
 
 Sevdiğim üç oyunu (**Elden Ring**, **Cyberpunk 2077** ve **The Witcher 3**) tanıtan bir web sitesi. Ziyaretçiler oyunların konusunu, özelliklerini, oyun içi ekran görüntülerini ve karakter sınıflarını inceleyebilir, sistem gereksinimlerini karşılaştırabilir ve oyunlara puan verip yorum yazabilir.
 
-🎬 **Video:** [1. hafta tanıtım videosu](https://drive.google.com/file/d/1HfenD-UO3b42gtnoXb2LIkhmQoaIq0Lw/view?usp=drive_link)
+🎬   **Video:** [1. hafta tanıtım videosu](https://drive.google.com/file/d/1HfenD-UO3b42gtnoXb2LIkhmQoaIq0Lw/view?usp=drive_link)
+      **Video:** [2. ve 3. hafta tanıtım videosu](https://drive.google.com/file/d/1hSJ4eZRfm6d-Q7b4lSqna7KldpNfwJY7/view?usp=drive_link)
+      **Video:** [4. hafta tanıtım videosu](https://drive.google.com/file/d/1p3v1OxCpz_ZHH2jA0RUv1d_SfvOKyQpv/view?usp=drive_link)
+      **Video:** [5. hafta tanıtım videosu](https://drive.google.com/file/d/165NmoOk2qAhSHJwhAYTshKvLCXi3UULf/view?usp=drive_link)
 
 ---
 
