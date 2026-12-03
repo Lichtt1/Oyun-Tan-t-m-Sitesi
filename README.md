@@ -1,5 +1,7 @@
 # Oyun Tanıtım Portalı
 
+Not: Ai'dan yardım alınmıştır.
+
 **BLM2537 Açık Kaynaklı Web Programlama: Dönem Projesi (2026–2027 Güz)**
 
 Sevdiğim üç oyunu (**Elden Ring**, **Cyberpunk 2077** ve **The Witcher 3**) tanıtan bir web sitesi. Ziyaretçiler oyunların konusunu, özelliklerini, oyun içi ekran görüntülerini ve karakter sınıflarını inceleyebilir, sistem gereksinimlerini karşılaştırabilir ve oyunlara puan verip yorum yazabilir.
